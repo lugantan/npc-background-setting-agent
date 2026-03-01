@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+
+*.pyc
+*.pyo
+*.pyd
+
+faiss_npc_index/
+faiss_world_index/
+faiss_diary_index/
+backend/app/faiss_npc_index/
+data/
+
+.DS_Store
